@@ -3,13 +3,15 @@
 # This file is distributed under the same license as the delineate package.
 # John Peter Sa <johnppetersa@gmail.com>, 2025.
 # William Teles <967teles@gmail.com>, 2026.
+# Igor Fernando Eliseo <higorfernando26@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: delineate\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-14 15:29+0800\n"
-"PO-Revision-Date: 2026-01-28 21:24+0000\n"
-"Last-Translator: William Teles <967teles@gmail.com>\n"
+"PO-Revision-Date: 2026-12-15 23:51+0000\n"
+"Last-Translator: Igor Fernando Eliseo "
+"<higorfernando26@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "seadve/delineate/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -17,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: data/io.github.seadve.Delineate.desktop.in.in:2
 #: data/io.github.seadve.Delineate.metainfo.xml.in.in:7 src/utils.rs:9
@@ -67,15 +69,15 @@ msgstr "📦 Exportar gráfico como PNG, SVG ou JPEG"
 
 #: data/io.github.seadve.Delineate.metainfo.xml.in.in:22
 msgid "Editor and viewer"
-msgstr ""
+msgstr "Editor e visualizador"
 
 #: data/io.github.seadve.Delineate.metainfo.xml.in.in:26
 msgid "Editor collapsed"
-msgstr ""
+msgstr "Editor recolhido"
 
 #: data/io.github.seadve.Delineate.metainfo.xml.in.in:30
 msgid "Tab overview"
-msgstr ""
+msgstr "Visão geral da aba"
 
 #: data/resources/ui/page.ui:75
 msgid "Zoom Out"
@@ -146,12 +148,9 @@ msgid "Save As"
 msgstr "Salve como"
 
 #: data/resources/ui/shortcuts.ui:55
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "New Document"
 msgctxt "shortcut window"
 msgid "Close Document"
-msgstr "Novo documento"
+msgstr "Fechar documento"
 
 #: data/resources/ui/shortcuts.ui:63
 msgctxt "shortcut window"
