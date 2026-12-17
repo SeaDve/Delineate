@@ -4,14 +4,14 @@
 # John Peter Sa <johnppetersa@gmail.com>, 2025.
 # William Teles <967teles@gmail.com>, 2026.
 # Igor Fernando Eliseo <higorfernando26@users.noreply.hosted.weblate.org>, 2026.
+# Igor Fernando Eliseo <higorfernandoeliseo2016@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: delineate\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-14 15:29+0800\n"
-"PO-Revision-Date: 2026-12-15 23:51+0000\n"
-"Last-Translator: Igor Fernando Eliseo "
-"<higorfernando26@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-17 00:51+0000\n"
+"Last-Translator: Igor Fernando Eliseo <higorfernandoeliseo2016@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "seadve/delineate/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -320,7 +320,9 @@ msgstr ""
 #. Translators: Replace "translator-credits" with your names. Put a comma between.
 #: src/about.rs:23
 msgid "translator-credits"
-msgstr "Vitor Cardoso, Tiago Lucas Flach, inkhorn, john peter sa"
+msgstr ""
+"Vitor Cardoso, Tiago Lucas Flach, inkhorn, john peter sa, Igor Fernando "
+"Eliseo"
 
 #: src/about.rs:30
 msgid "Donate"
